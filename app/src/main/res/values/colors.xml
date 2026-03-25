@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="my1">#DFD16F2D</color>
+    <color name="my2">#d1cbc7</color>
+    <color name="my3">#968c84</color>
+    <color name="my4">#dea97e</color>
+    <color name="my5">#F62B1C</color>
+    <color name="my6">#F62B1B</color>
+    <color name="blue">#166df7</color>
+
+    <color name="darkgray">#666666</color>
+    <color name="newgray">#00C0C0C0</color>
+
+    <color name="transparent_color">@android:color/transparent</color>
+
+
+</resources>

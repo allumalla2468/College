@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+
+        <shape>
+
+            <gradient android:startColor="@color/my5" android:endColor="@color/my5"/>
+            <corners android:radius="@dimen/_70sdp"/>
+
+        </shape>
+    </item>
+
+</selector>
